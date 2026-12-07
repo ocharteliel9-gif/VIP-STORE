@@ -1,58 +1,274 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#090909">
-<title>VIP STORE | Premium Gaming Shop</title>
-<style>
-:root{--bg:#090909;--card:#15130e;--gold:#d9ad4d;--gold2:#f5dda0;--muted:#b9b09e;--line:#6e5528;--green:#20c76a}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#38290e 0,transparent 42%),var(--bg);color:#f8f4e9;font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif}
-.wrap{width:min(1120px,92%);margin:auto}header{position:sticky;top:0;z-index:10;background:#090909ed;backdrop-filter:blur(12px);border-bottom:1px solid #6e552855}
-.nav{height:72px;display:flex;align-items:center;justify-content:space-between;position:relative}.brand{font-size:25px;font-weight:950;letter-spacing:3px;color:var(--gold2);text-decoration:none}.brand span{color:white}
-.navlinks{display:flex;align-items:center;gap:22px}.navlinks a{color:var(--muted);font-size:14px;text-decoration:none}.navlinks a:hover{color:var(--gold2)}.navlinks .wa{border:1px solid var(--line);padding:9px 13px;border-radius:9px;color:var(--gold2)}
-.menu-toggle{display:none;background:#17140d;border:1px solid var(--line);color:var(--gold2);padding:8px 12px;border-radius:9px;font-size:20px}
-.hero{text-align:center;padding:76px 0 52px}.eyebrow{font-size:12px;letter-spacing:4px;color:var(--gold);font-weight:800}.hero h1{font-size:clamp(38px,7vw,76px);line-height:1.03;letter-spacing:-2px;margin:15px 0;background:linear-gradient(110deg,#fff4cc,#d6a53c 50%,#fff0bd);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{max-width:620px;margin:0 auto 25px;color:var(--muted);line-height:1.7}.cta{display:inline-block;padding:14px 22px;border-radius:10px;background:linear-gradient(135deg,#f1d486,#b9872b);color:#171108;text-decoration:none;font-weight:900}.stats{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:28px}.stat{padding:10px 14px;border:1px solid #6e552855;border-radius:10px;background:#12110e;color:var(--muted);font-size:12px}.stat b{color:var(--gold2)}
-.sectionhead{margin:22px 0;display:flex;justify-content:space-between;align-items:end}.sectionhead h2{margin:0;font-size:28px}.sectionhead p{margin:5px 0 0;color:var(--muted);font-size:13px}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;padding-bottom:60px}.product{background:linear-gradient(155deg,#1b1913,#10100e 70%);border:1px solid #6e552866;border-radius:16px;padding:20px;min-height:210px;display:flex;flex-direction:column;transition:.2s;position:relative;overflow:hidden}.product:before{content:"";height:2px;position:absolute;top:0;left:0;right:0;background:linear-gradient(90deg,transparent,var(--gold),transparent)}.product:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 15px 35px #0008}.icon{width:42px;height:42px;display:grid;place-items:center;background:#332710;border-radius:12px;color:var(--gold2);font-size:20px;margin-bottom:13px}.product h3{font-size:16px;margin:0 0 7px}.desc{font-size:12px;color:var(--muted);line-height:1.5;margin:0 0 16px}.bottom{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto}.price{font-size:19px;font-weight:900;color:var(--gold2);white-space:nowrap}.price small{font-size:11px;color:var(--muted)}.buy{border:0;border-radius:9px;padding:10px 12px;background:var(--green);color:#062512;font-weight:900;font-size:12px;cursor:pointer}.buy:active{transform:scale(.97)}
-.notice{margin:0 0 55px;padding:25px;border:1px solid #6e552866;border-radius:16px;background:linear-gradient(120deg,#211a0d,#11100d);text-align:center}.notice h2{margin:0 0 8px;color:var(--gold2)}.notice p{margin:0;color:var(--muted);font-size:13px;line-height:1.6}footer{border-top:1px solid #6e552855;padding:25px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot b{color:var(--gold2)}
-@media(min-width:1100px){.wrap{width:min(1160px,88%)}.grid{gap:21px}.product{padding:23px;min-height:225px}}
-@media(max-width:760px){.nav{height:64px}.menu-toggle{display:block}.navlinks{display:none;position:absolute;top:58px;left:0;right:0;background:#11100d;border:1px solid var(--line);border-radius:12px;padding:12px;box-shadow:0 14px 30px #000b;flex-direction:column;align-items:stretch;gap:0}.navlinks.open{display:flex}.navlinks a{padding:13px 10px;border-bottom:1px solid #ffffff12}.navlinks a:last-child{border-bottom:0}.navlinks .wa{text-align:center;margin-top:8px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.product{padding:15px;min-height:215px}.hero{padding:48px 0 35px}}
-@media(max-width:520px){.wrap{width:calc(100% - 28px)}.grid{grid-template-columns:1fr}.product{min-height:unset;padding:17px}.bottom{margin-top:12px}.sectionhead{align-items:start;flex-direction:column}.hero h1{font-size:clamp(34px,9vw,48px)}.hero p{font-size:14px}.stats{gap:7px}.stat{padding:9px 10px;font-size:11px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>VIP STORE | Tienda digital</title>
+  <style>
+    :root {
+      --bg: #080808;
+      --panel: #121212;
+      --panel-2: #191919;
+      --gold: #d8ad4b;
+      --gold-light: #f3d88b;
+      --text: #f5f1e7;
+      --muted: #aaa397;
+      --line: rgba(216,173,75,.22);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 50% -10%, rgba(216,173,75,.13), transparent 34rem),
+        var(--bg);
+      color: var(--text);
+      font-family: Inter, system-ui, -apple-system, Segoe UI, sans-serif;
+    }
+    a { color: inherit; text-decoration: none; }
+    .topline { height: 3px; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(8,8,8,.92); backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav {
+      max-width: 1120px; margin: auto; padding: 16px 22px;
+      display: flex; align-items: center; justify-content: space-between; gap: 18px;
+    }
+    .brand { font-weight: 900; letter-spacing: 2px; font-size: 1.15rem; }
+    .brand span { color: var(--gold); }
+    .links { display: flex; align-items: center; gap: 24px; color: var(--muted); font-size: .92rem; }
+    .links a:hover { color: var(--gold-light); }
+    .menu-btn {
+      display: none; border: 1px solid var(--line); background: var(--panel);
+      color: var(--gold-light); border-radius: 10px; padding: 9px 12px; font-size: 1.1rem;
+    }
+    .hero {
+      max-width: 1120px; margin: auto; padding: 78px 22px 56px; text-align: center;
+    }
+    .eyebrow {
+      display: inline-block; color: var(--gold-light); border: 1px solid var(--line);
+      border-radius: 999px; padding: 7px 13px; font-size: .75rem; letter-spacing: 2px;
+      text-transform: uppercase; background: rgba(216,173,75,.06);
+    }
+    h1 { margin: 20px 0 12px; font-size: clamp(2.5rem, 8vw, 5rem); letter-spacing: 3px; line-height: 1; }
+    h1 span { color: var(--gold); }
+    .hero p { max-width: 600px; margin: 0 auto; color: var(--muted); line-height: 1.7; }
+    .hero-actions { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+    .btn {
+      display: inline-flex; justify-content: center; align-items: center; gap: 8px;
+      border: 1px solid var(--gold); border-radius: 10px; padding: 12px 18px;
+      background: linear-gradient(135deg, #e4c16d, #b8872e); color: #171109;
+      font-weight: 800; transition: .2s; cursor: pointer;
+    }
+    .btn:hover { transform: translateY(-2px); filter: brightness(1.08); }
+    .btn.secondary { color: var(--gold-light); background: transparent; border-color: var(--line); }
+    section { max-width: 1120px; margin: auto; padding: 28px 22px 70px; }
+    .section-head { display: flex; justify-content: space-between; align-items: end; gap: 14px; margin-bottom: 24px; }
+    h2 { margin: 0; font-size: clamp(1.6rem, 4vw, 2.2rem); }
+    h2 span { color: var(--gold); }
+    .section-head p { color: var(--muted); margin: 7px 0 0; font-size: .9rem; }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 17px; }
+    .product {
+      position: relative; overflow: hidden; padding: 22px; min-height: 225px;
+      border: 1px solid var(--line); border-radius: 17px;
+      background: linear-gradient(145deg, rgba(255,255,255,.035), transparent 55%), var(--panel);
+      display: flex; flex-direction: column;
+    }
+    .product::before {
+      content: ""; position: absolute; width: 130px; height: 130px; right: -65px; top: -65px;
+      border-radius: 50%; background: rgba(216,173,75,.08); filter: blur(2px);
+    }
+    .tag { color: var(--gold-light); font-size: .7rem; letter-spacing: 1.4px; text-transform: uppercase; }
+    .product h3 { position: relative; margin: 13px 0 8px; font-size: 1.12rem; line-height: 1.35; }
+    .product p { margin: 0 0 18px; color: var(--muted); font-size: .88rem; line-height: 1.55; }
+    .buy-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: auto; }
+    .price { color: var(--gold-light); font-weight: 900; font-size: 1.15rem; white-space: nowrap; }
+    .buy { border: 0; border-radius: 9px; padding: 10px 13px; background: var(--gold); color: #171109; font-weight: 800; cursor: pointer; }
+    .buy:hover { background: var(--gold-light); }
+    .contact {
+      margin-top: 12px; padding: 28px; border: 1px solid var(--line); border-radius: 17px;
+      background: var(--panel); text-align: center;
+    }
+    .contact p { color: var(--muted); }
+    footer { border-top: 1px solid var(--line); padding: 25px 20px; text-align: center; color: var(--muted); font-size: .82rem; }
+    footer strong { color: var(--gold-light); }
+    @media (max-width: 760px) {
+      .nav { padding: 14px 17px; }
+      .menu-btn { display: inline-block; }
+      .links {
+        display: none; position: absolute; top: calc(100% + 1px); left: 0; right: 0;
+        padding: 18px 22px 22px; background: #0c0c0c; border-bottom: 1px solid var(--line);
+        flex-direction: column; align-items: stretch; gap: 0;
+      }
+      .links.open { display: flex; }
+      .links a { padding: 12px 3px; border-bottom: 1px solid rgba(255,255,255,.06); }
+      .hero { padding: 62px 19px 42px; }
+      section { padding: 22px 17px 55px; }
+      .grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; }
+      .product { padding: 17px; min-height: 235px; }
+      .buy-row { align-items: stretch; flex-direction: column; }
+      .buy { width: 100%; }
+      .section-head { align-items: start; flex-direction: column; }
+    }
+    @media (max-width: 420px) {
+      .grid { grid-template-columns: 1fr; }
+      .product { min-height: auto; }
+      .buy-row { flex-direction: row; align-items: center; }
+      .buy { width: auto; }
+    }
+  </style>
 </head>
 <body>
-<header><div class="wrap nav">
-<a class="brand" href="#inicio">👑 VIP<span> STORE</span></a>
-<button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="siteMenu">☰</button>
-<nav class="navlinks" id="siteMenu"><a href="#inicio">Inicio</a><a href="#productos">Productos</a><a href="#contacto">Contacto</a><a class="wa" href="https://wa.me/5493704902792" target="_blank" rel="noopener">WhatsApp ↗</a></nav>
-</div></header>
-<main class="wrap">
-<section class="hero" id="inicio"><div class="eyebrow">✦ PREMIUM GAMING SHOP ✦</div><h1>ELEVA TU EXPERIENCIA GAMING</h1><p>Descubre herramientas, configuraciones y productos digitales para personalizar tu experiencia. Elige tu producto y consulta la compra directamente por WhatsApp.</p><a class="cta" href="#productos">EXPLORAR PRODUCTOS ↓</a><div class="stats"><div class="stat"><b>11</b> productos</div><div class="stat"><b>VIP</b> selección digital</div><div class="stat"><b>WhatsApp</b> atención directa</div></div></section>
-<section id="productos"><div class="sectionhead"><div><h2>Catálogo VIP</h2><p>Selecciona un producto para consultar tu compra.</p></div></div><div class="grid" id="catalog"></div></section>
-<section class="notice"><h2>BIENVENIDO A VIP STORE 👑</h2><p>Al tocar “Consultar por WhatsApp”, se abrirá un mensaje preparado. Recuerda enviarlo para iniciar la conversación. Los productos digitales se entregan según confirmación del vendedor.</p></section>
-</main>
-<footer id="contacto"><div class="wrap foot"><div><b>👑 VIP STORE</b><br>PREMIUM GAMING SHOP</div><div>WhatsApp: +54 9 370 490-2792<br>© <span id="year"></span> VIP STORE. Todos los derechos reservados.</div></div></footer>
-<script>
-const phone="5493704902792";
-const products=[
-["+1000 Comandos SetEdit (Tabla Global)",500,"Colección de comandos y ajustes para SetEdit.","⚙️"],
-["Pack VIP",100,"Acceso al pack digital VIP.","👑"],
-["Generador de Sensibilidades",100,"Herramienta para generar configuraciones de sensibilidad.","🎯"],
-["+1000 Comandos Brevent",500,"Colección de comandos para Brevent.","⌨️"],
-["Sensi 30%",40,"Configuración de sensibilidad del 30%.","🎮"],
-["3 JSON",80,"Paquete de tres archivos JSON.","📦"],
-["Sensibilidad Indonesia",40,"Configuración de sensibilidad estilo Indonesia.","🌏"],
-["Sensibilidad Brasileña",50,"Configuración de sensibilidad estilo Brasil.","🇧🇷"],
-["FPS más estables",20,"Recomendaciones y ajustes orientados a la estabilidad.","🚀"],
-["20.000 Comandos Brevent",1000,"Colección ampliada de comandos Brevent.","💻"],
-["30 Comandos SetEdit",10,"Paquete de 30 comandos SetEdit.","🛠️"]
-];
-const catalog=document.getElementById("catalog");
-products.forEach(([name,price,desc,icon])=>{const card=document.createElement("article");card.className="product";const symbol=document.createElement("div");symbol.className="icon";symbol.textContent=icon;const title=document.createElement("h3");title.textContent=name;const description=document.createElement("p");description.className="desc";description.textContent=desc;const bottom=document.createElement("div");bottom.className="bottom";const cost=document.createElement("div");cost.className="price";cost.append(document.createTextNode(price.toLocaleString("es-AR")+" "));const small=document.createElement("small");small.textContent="💎 diamantes";cost.append(small);const button=document.createElement("button");button.className="buy";button.textContent="CONSULTAR";button.addEventListener("click",()=>{const msg=`Hola, quiero comprar ${name} de VIP STORE. Precio: ${price.toLocaleString("es-AR")} diamantes. ¿Me pueden indicar cómo continuar con la compra?`;window.open(`https://wa.me/${phone}?text=${encodeURIComponent(msg)}`,"_blank","noopener");});bottom.append(cost,button);card.append(symbol,title,description,bottom);catalog.append(card);});
-document.getElementById("year").textContent=new Date().getFullYear();
-const toggle=document.getElementById("menuToggle"),menu=document.getElementById("siteMenu");
-toggle.addEventListener("click",()=>{const open=menu.classList.toggle("open");toggle.setAttribute("aria-expanded",String(open));toggle.textContent=open?"✕":"☰";});
-menu.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{menu.classList.remove("open");toggle.setAttribute("aria-expanded","false");toggle.textContent="☰";}));
-</script>
-</body></html>
+  <div class="topline"></div>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="#inicio">VIP <span>STORE</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <div class="links" id="navLinks">
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#contacto">Contacto</a>
+        <a href="https://wa.me/5493704902792" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <span class="eyebrow">Tienda digital premium</span>
+      <h1>VIP <span>STORE</span></h1>
+      <p>Herramientas, configuraciones y recursos digitales para personalizar tu experiencia móvil.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#productos">Ver productos</a>
+        <a class="btn secondary" href="https://wa.me/5493704902792" target="_blank" rel="noopener">Contactar por WhatsApp</a>
+      </div>
+    </section>
+
+    <section id="productos">
+      <div class="section-head">
+        <div>
+          <h2>Productos <span>VIP</span></h2>
+          <p>Selecciona un producto para consultar o realizar tu pedido.</p>
+        </div>
+      </div>
+
+      <div class="grid">
+        <article class="product">
+          <span class="tag">SetEdit · Global</span>
+          <h3>+1000 Comandos SetEdit (Tabla Global)</h3>
+          <p>Colección de ajustes para revisar compatibilidad y configuración.</p>
+          <div class="buy-row"><span class="price">500 💎</span><button class="buy" data-product="+1000 Comandos SetEdit (Tabla Global)" data-price="500">Comprar</button></div>
+        </article>
+
+        <article class="product">
+          <span class="tag">Pack especial</span>
+          <h3>Pack VIP</h3>
+          <p>Recursos digitales reunidos en un solo paquete.</p>
+          <div class="buy-row"><span class="price">100 💎</span><button class="buy" data-product="Pack VIP" data-price="100">Comprar</button></div>
+        </article>
+
+        <article class="product">
+          <span class="tag">Gaming</span>
+          <h3>Generador de Sensibilidades</h3>
+          <p>Herramienta para crear configuraciones de sensibilidad.</p>
+          <div class="buy-row"><span class="price">100 💎</span><button class="buy" data-product="Generador de Sensibilidades" data-price="100">Comprar</button></div>
+        </article>
+
+        <article class="product">
+          <span class="tag">Gaming</span>
+          <h3>Sensi 30%</h3>
+          <p>Recurso de configuración de sensibilidad.</p>
+          <div class="buy-row"><span class="price">40 💎</span><button class="buy" data-product="Sensi 30%" data-price="40">Comprar</button></div>
+        </article>
+
+        <article class="product">
+          <span class="tag">Configuración</span>
+          <h3>3 JSON</h3>
+          <p>Paquete de tres archivos de configuración.</p>
+          <div class="buy-row"><span class="price">80 💎</span><button class="buy" data-product="3 JSON" data-price="80">Comprar</button></div>
+        </article>
+
+        <article class="product">
+          <span class="tag">Gaming</span>
+          <h3>Sensibilidad Indonesia</h3>
+          <p>Configuración de sensibilidad para probar y ajustar.</p>
+          <div class="buy-row"><span class="price">40 💎</span><button class="buy" data-product="Sensibilidad Indonesia" data-price="40">Comprar</button></div>
+        </article>
+
+        <article class="product">
+          <span class="tag">Gaming</span>
+          <h3>Sensibilidad Brasileña</h3>
+          <p>Configuración de sensibilidad para probar y ajustar.</p>
+          <div class="buy-row"><span class="price">50 💎</span><button class="buy" data-product="Sensibilidad Brasileña" data-price="50">Comprar</button></div>
+        </article>
+
+        <article class="product">
+          <span class="tag">Rendimiento</span>
+          <h3>FPS más estables</h3>
+          <p>Guía y ajustes orientados a mejorar la estabilidad cuando el dispositivo lo permite.</p>
+          <div class="buy-row"><span class="price">20 💎</span><button class="buy" data-product="FPS más estables" data-price="20">Comprar</button></div>
+        </article>
+
+        <article class="product">
+          <span class="tag">Brevent · Colección</span>
+          <h3>10.000 Comandos Brevent</h3>
+          <p>Biblioteca de comandos y ajustes Android con clasificación y revisión de compatibilidad.</p>
+          <div class="buy-row"><span class="price">700 💎</span><button class="buy" data-product="10.000 Comandos Brevent" data-price="700">Comprar</button></div>
+        </article>
+
+        <article class="product">
+          <span class="tag">SetEdit</span>
+          <h3>30 Comandos SetEdit</h3>
+          <p>Selección de ajustes para consultar y evaluar según el dispositivo.</p>
+          <div class="buy-row"><span class="price">10 💎</span><button class="buy" data-product="30 Comandos SetEdit" data-price="10">Comprar</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="contact">
+        <span class="eyebrow">Atención y pedidos</span>
+        <h2 style="margin-top:16px">¿Necesitas <span style="color:var(--gold)">ayuda</span>?</h2>
+        <p>Escríbenos por WhatsApp para consultar disponibilidad y detalles de los productos.</p>
+        <a class="btn" href="https://wa.me/5493704902792?text=Hola%2C%20quiero%20consultar%20por%20VIP%20STORE." target="_blank" rel="noopener">Abrir WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 <strong>VIP STORE</strong> · Tienda digital</footer>
+
+  <script>
+    const WHATSAPP_NUMBER = "5493704902792";
+
+    document.querySelectorAll(".buy").forEach((button) => {
+      button.addEventListener("click", () => {
+        const product = button.dataset.product;
+        const price = button.dataset.price;
+        const message = `Hola, quiero comprar ${product} por ${price} diamantes.`;
+        const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+        window.open(url, "_blank", "noopener");
+      });
+    });
+
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    menuBtn.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", String(isOpen));
+      menuBtn.textContent = isOpen ? "✕" : "☰";
+    });
+
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.textContent = "☰";
+      });
+    });
+  </script>
+</body>
+</html>
